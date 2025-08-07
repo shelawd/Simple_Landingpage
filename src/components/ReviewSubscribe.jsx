@@ -1,4 +1,5 @@
 import React from 'react';
+import ImageSubscribe from "../assets/images/ImageSubscribe.png"
 
 function ReviewSubscribe() {
   return (
@@ -6,7 +7,7 @@ function ReviewSubscribe() {
       <div className="relative bg-gray-800 text-white">
         {/* Gambar Latar Belakang */}
         <img
-          src="/src/assets/images/ImageSubscribe.png"
+          src={ImageSubscribe}
           alt="Living room with a large sofa"
           className="absolute inset-0 h-full w-full object-cover"
         />

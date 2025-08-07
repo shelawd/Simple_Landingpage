@@ -1,5 +1,12 @@
 import React from "react";
-
+import image1 from "../assets/images/ImageProduct-1.png"
+import image2 from "../assets/images/ImageProduct-2.png"
+import image3 from "../assets/images/ImageProduct-3.png"
+import image4 from "../assets/images/ImageProduct-4.png"
+import image5 from "../assets/images/ImageProduct-5.png"
+import image6 from "../assets/images/ImageProduct-6.png"
+import image7 from "../assets/images/ImageProduct-7.png"
+import image8 from "../assets/images/ImageProduct-8.png"
 
 function ProductCard({ product }) {
   return (
@@ -41,14 +48,14 @@ function ProductCard({ product }) {
 
 function Products() {
   const productData = [
-    { image: "/src/assets/images/ImageProduct-1.png", title: "Fabric Chair", price: "$105.00", priceDiscount: "$95.00" },
-    { image: "/src/assets/images/ImageProduct-2.png", title: "Wooden Table", price: "$120.00", priceDiscount: "$110.00" },
-    { image: "/src/assets/images/ImageProduct-3.png", title: "Modern Lamp", price: "$50.00", priceDiscount: "$40.00" },
-    { image: "/src/assets/images/ImageProduct-4.png", title: "Sleek Sofa", price: "$450.00", priceDiscount: "$425.00" },
-    { image: "/src/assets/images/ImageProduct-5.png", title: "Minimalist Bed", price: "$550.00", priceDiscount: "$500.00" },
-    { image: "/src/assets/images/ImageProduct-6.png", title: "Office Desk", price: "$250.00", priceDiscount: "$220.00" },
-    { image: "/src/assets/images/ImageProduct-7.png", title: "Cozy Armchair", price: "$180.00", priceDiscount: "$165.00" },
-    { image: "/src/assets/images/ImageProduct-8.png", title: "Bookshelf", price: "$130.00", priceDiscount: "$115.00" },
+    { image: image1, title: "Fabric Chair", price: "$105.00", priceDiscount: "$95.00" },
+    { image: image2, title: "Wooden Table", price: "$120.00", priceDiscount: "$110.00" },
+    { image: image3, title: "Modern Lamp", price: "$50.00", priceDiscount: "$40.00" },
+    { image: image4, title: "Sleek Sofa", price: "$450.00", priceDiscount: "$425.00" },
+    { image: image5, title: "Minimalist Bed", price: "$550.00", priceDiscount: "$500.00" },
+    { image: image6, title: "Office Desk", price: "$250.00", priceDiscount: "$220.00" },
+    { image: image7, title: "Cozy Armchair", price: "$180.00", priceDiscount: "$165.00" },
+    { image: image8, title: "Bookshelf", price: "$130.00", priceDiscount: "$115.00" },
   ];
 
   return (

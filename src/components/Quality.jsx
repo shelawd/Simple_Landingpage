@@ -1,5 +1,14 @@
 import React from "react";
 import { FaStar } from "react-icons/fa";
+import imageSofa from "../assets/images/ImageSofa.png"
+import ImageNightStand from "../assets/images/ImageNightStand.png"
+import imageBedroom from "../assets/images/ImageBedroom.png"
+import imageSubtract from "../assets/icons/Subtract.png"
+import imageFrame1 from "../assets/images/Frame1.png"
+import imageFrame2 from "../assets/images/Frame2.png"
+import iconSofa from "../assets/icons/icon-sofa.png"
+import iconHammer from "../assets/icons/icon-hammer.png"
+import iconCommand from "../assets/icons/icon-command.png"
 
 const Rating = ({ stars, score, label }) => (
   <div>
@@ -38,17 +47,17 @@ const ProductCard = ({ title, imageSrc, imageAlt }) => (
 const products = [
   {
     title: "Sofa",
-    imageSrc: "/src/assets/images/ImageSofa.png",
+    imageSrc: imageSofa,
     imageAlt: "Sofa",
   },
   {
     title: "Nightstand",
-    imageSrc: "/src/assets/images/ImageNightStand.png",
+    imageSrc: ImageNightStand,
     imageAlt: "Nightstand",
   },
   {
     title: "Bedroom",
-    imageSrc: "/src/assets/images/ImageBedroom.png",
+    imageSrc: imageBedroom,
     imageAlt: "Bedroom",
   },
 ];
@@ -74,19 +83,19 @@ function Quality() {
             <div>
               <ul className="mt-8 space-y-4">
                 <li className="flex items-center">
-                  <img src="/src/assets/icons/Subtract.png" alt="" />
+                  <img src={imageSubtract} alt="" />
                   <span className="ms-4 text-[#191A15] font-semibold">
                     Experience Unparalleled Quality
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <img src="/src/assets/icons/Subtract.png" alt="" />
+                  <img src={imageSubtract} alt="" />
                   <span className="ms-4 text-[#191A15] font-semibold">
                     Built to Last for Generations
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <img src="/src/assets/icons/Subtract.png" alt="" />
+                  <img src={imageSubtract} alt="" />
                   <span className="ms-4 text-[#191A15] font-semibold">
                     Loved by Customers Worldwide
                   </span>
@@ -105,7 +114,7 @@ function Quality() {
           <div className="md:w-1/2">
             <img
               className="w-full h-auto rounded-lg"
-              src="/src/assets/images/Frame1.png"
+              src={imageFrame1}
               alt="High-quality bedroom furniture with elegant design"
             />
           </div>
@@ -129,7 +138,7 @@ function Quality() {
           <div className="md:w-1/2">
             <img
               className="w-full h-auto rounded-lg"
-              src="/src/assets/images/Frame2.png"
+              src={imageFrame2}
               alt="High-quality bedroom furniture with elegant design"
             />
           </div>
@@ -148,19 +157,19 @@ function Quality() {
             <div>
               <ul className="mt-8 space-y-4">
                 <li className="flex items-center">
-                  <img src="/src/assets/icons/Subtract.png" alt="" />
+                  <img src={imageSubtract} alt="" />
                   <span className="ms-4 text-[#191A15] font-semibold">
                     Unmatched Comfort
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <img src="/src/assets/icons/Subtract.png" alt="" />
+                  <img src={imageSubtract} alt="" />
                   <span className="ms-4 text-[#191A15] font-semibold">
                     Crafted for Quality
                   </span>
                 </li>
                 <li className="flex items-center">
-                  <img src="/src/assets/icons/Subtract.png" alt="" />
+                  <img src={imageSubtract} alt="" />
                   <span className="ms-4 text-[#191A15] font-semibold">
                     Stylish Elegance
                   </span>
@@ -203,7 +212,7 @@ function Quality() {
               {/* Item 1 */}
               <div className="flex items-start gap-5">
                 <img
-                  src="/src/assets/icons/icon-sofa.png"
+                  src={iconSofa}
                   alt="Sofa Icon"
                   className="w-8 h-8 shrink-0 mt-1"
                 />
@@ -221,7 +230,7 @@ function Quality() {
               {/* Item 2 */}
               <div className="flex items-start gap-5">
                 <img
-                  src="/src/assets/icons/icon-hammer.png"
+                  src={iconHammer}
                   alt="Hammer Icon"
                   className="w-8 h-8 shrink-0 mt-1"
                 />
@@ -239,7 +248,7 @@ function Quality() {
               {/* Item 3 */}
               <div className="flex items-start gap-5">
                 <img
-                  src="/src/assets/icons/icon-command.png"
+                  src={iconCommand}
                   alt="Support Icon"
                   className="w-8 h-8 shrink-0 mt-1"
                 />

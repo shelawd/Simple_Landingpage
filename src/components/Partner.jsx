@@ -1,4 +1,13 @@
 import React from "react";
+import tableImage from "../assets/images/ImageTable.png";
+import chairImage from "../assets/images/ImageChair.png";
+import deskImage from "../assets/images/ImageDesks.png";
+import lowesLogo from "../assets/icons/Lowe’s.png"; 
+import dewaltLogo from "../assets/icons/DeWalt.png";
+import homeDepotLogo from "../assets/icons/Home Depot.png";
+import ikeaLogo from "../assets/icons/IKEA.png";
+import makitaLogo from "../assets/icons/Makita.png";
+import mLogo from "../assets/icons/3M.png";
 
 function ProductCard({ title, imageSrc, imageAlt }) {
   return (
@@ -27,17 +36,17 @@ function ProductCard({ title, imageSrc, imageAlt }) {
 const products = [
   {
     title: "Dining Tables",
-    imageSrc: "/src/assets/images/ImageTable.png",
+    imageSrc: tableImage,
     imageAlt: "Dining Table",
   },
   {
     title: "Chairs",
-    imageSrc: "/src/assets/images/ImageChair.png",
+    imageSrc: chairImage,
     imageAlt: "Chair",
   },
   {
     title: "Office Desks",
-    imageSrc: "/src/assets/images/ImageDesks.png",
+    imageSrc: deskImage,
     imageAlt: "Office Desk",
   },
 ];
@@ -47,12 +56,12 @@ function Partner() {
     <div className="py-16 lg:py-24">
       {/* --- Bagian Logo Partner --- */}
       <div className="mb-16 flex flex-wrap items-center justify-center gap-x-10 gap-y-8 px-4 md:gap-x-16 lg:mb-24">
-        <img src="/src/assets/icons/Lowe’s.png" alt="Lowe's logo" className="h-7 object-contain md:h-8" />
-        <img src="/src/assets/icons/DeWalt.png" alt="DeWalt logo" className="h-7 object-contain md:h-8" />
-        <img src="/src/assets/icons/Home Depot.png" alt="Home Depot logo" className="h-7 object-contain md:h-8" />
-        <img src="/src/assets/icons/IKEA.png" alt="IKEA logo" className="h-7 object-contain md:h-8" />
-        <img src="/src/assets/icons/Makita.png" alt="Makita logo" className="h-7 object-contain md:h-8" />
-        <img src="/src/assets/icons/3M.png" alt="3M logo" className="h-7 object-contain md:h-8" />
+        <img src={lowesLogo} alt="Lowe's logo" className="h-7 object-contain md:h-8" />
+        <img src={dewaltLogo} alt="DeWalt logo" className="h-7 object-contain md:h-8" />
+        <img src={homeDepotLogo} alt="Home Depot logo" className="h-7 object-contain md:h-8" />
+        <img src={ikeaLogo} alt="IKEA logo" className="h-7 object-contain md:h-8" />
+        <img src={makitaLogo} alt="Makita logo" className="h-7 object-contain md:h-8" />
+        <img src={mLogo} alt="3M logo" className="h-7 object-contain md:h-8" />
       </div>
 
       {/* --- Bagian Produk --- */}

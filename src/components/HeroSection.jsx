@@ -1,4 +1,9 @@
 import React from "react";
+import heroImage from "../assets/images/Rectangle1.png"
+import icon1 from "../assets/icons/Icon1.svg"
+import icon2 from "../assets/icons/Icon2.svg"
+import icon3 from "../assets/icons/Icon3.svg"
+import icon4 from "../assets/icons/Icon4.svg"
 
 function HeroSection() {
   return (
@@ -46,7 +51,7 @@ function HeroSection() {
           {/* Right Image */}
           <div className="md:w-1/2 mt-10 md:mt-0">
             <img
-              src="/src/assets/images/Rectangle1.png"
+              src={heroImage}
               alt="Comfortable yellow chair in a bright room"
               className="rounded-3xl lg:rounded-[48px] object-cover w-full h-auto shadow-xl"
             />
@@ -59,7 +64,7 @@ function HeroSection() {
             {/* Feature 1 */}
             <div className="flex items-center gap-4">
               <img
-                src="/src/assets/icons/Location.svg"
+                src={icon1}
                 alt="Comfort icon"
                 className="h-10 w-10 flex-shrink-0"
               />
@@ -75,7 +80,7 @@ function HeroSection() {
             {/* Feature 2 */}
             <div className="flex items-center gap-4">
               <img
-                src="/src/assets/icons/Location (1).svg"
+                src={icon2}
                 alt="Quality icon"
                 className="h-10 w-10 flex-shrink-0"
               />
@@ -92,7 +97,7 @@ function HeroSection() {
             {/* Feature 3 */}
             <div className="flex items-center gap-4">
               <img
-                src="/src/assets/icons/Location (2).svg"
+                src={icon3}
                 alt="Shipping icon"
                 className="h-10 w-10 flex-shrink-0"
               />
@@ -107,7 +112,7 @@ function HeroSection() {
             {/* Feature 4 */}
             <div className="flex items-center gap-4">
               <img
-                src="/src/assets/icons/Location (3).svg"
+                src={icon4}
                 alt="Checkout icon"
                 className="h-10 w-10 flex-shrink-0"
               />

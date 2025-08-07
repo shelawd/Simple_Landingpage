@@ -1,4 +1,10 @@
 import React from "react";
+import imageGallery1 from "../assets/images/Gallery1.png"
+import imageGallery2 from "../assets/images/Gallery2.png"
+import imageGallery3 from "../assets/images/Gallery3.png"
+import imageGallery4 from "../assets/images/Gallery4.png"
+import imageGallery5 from "../assets/images/Gallery5.png"
+import imageGallery6 from "../assets/images/Gallery6.png"
 
 const GalleryItem = ({ src, alt, className = "" }) => (
   <div className={`group relative h-full w-full overflow-hidden rounded-2xl ${className}`}>
@@ -13,12 +19,12 @@ const GalleryItem = ({ src, alt, className = "" }) => (
 
 function FurnitureGallery() {
   const galleryImages = [
-    { src: "/src/assets/images/Gallery1.png", alt: "Modern living room with stylish sofa" },
-    { src: "/src/assets/images/Gallery2.png", alt: "Minimalist wooden dining table" },
-    { src: "/src/assets/images/Gallery3.png", alt: "Cozy bedroom with elegant lighting" },
-    { src: "/src/assets/images/Gallery4.png", alt: "Sleek office desk setup" },
-    { src: "/src/assets/images/Gallery5.png", alt: "Comfortable armchair in a reading nook" },
-    { src: "/src/assets/images/Gallery6.png", alt: "Outdoor patio furniture set" },
+    { src: imageGallery1, alt: "Modern living room with stylish sofa" },
+    { src: imageGallery2, alt: "Minimalist wooden dining table" },
+    { src: imageGallery3, alt: "Cozy bedroom with elegant lighting" },
+    { src: imageGallery4, alt: "Sleek office desk setup" },
+    { src: imageGallery5, alt: "Comfortable armchair in a reading nook" },
+    { src: imageGallery6, alt: "Outdoor patio furniture set" },
   ];
 
   return (
